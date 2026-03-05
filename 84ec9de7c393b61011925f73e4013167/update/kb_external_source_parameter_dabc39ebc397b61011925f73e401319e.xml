@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="kb_external_source_parameter">
+    <kb_external_source_parameter action="INSERT_OR_UPDATE">
+        <name>include_file_pattern</name>
+        <source display_value="Enter unique name for the external source">00cb796bc397b61011925f73e40131aa</source>
+        <sys_class_name>kb_external_source_parameter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-04 12:29:00</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>dabc39ebc397b61011925f73e401319e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>include_file_pattern</sys_name>
+        <sys_package display_value="IPLookup" source="x_1889261_iplookup">84ec9de7c393b61011925f73e4013167</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IPLookup">84ec9de7c393b61011925f73e4013167</sys_scope>
+        <sys_update_name>kb_external_source_parameter_dabc39ebc397b61011925f73e401319e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-04 12:29:00</sys_updated_on>
+        <value>Enter a comma-separated list of regular expressions for file names that need to be included to create articles.</value>
+    </kb_external_source_parameter>
+</record_update>
