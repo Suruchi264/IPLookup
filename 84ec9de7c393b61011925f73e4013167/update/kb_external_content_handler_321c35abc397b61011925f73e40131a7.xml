@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="kb_external_content_handler">
+    <kb_external_content_handler action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <display_name>Enter unique name for the external source - Process</display_name>
+        <name>Process</name>
+        <run_type>for_each</run_type>
+        <script_include display_value="KBWebDAVContentProcessor">1c03a9bb3b1003007538870044efc40b</script_include>
+        <sequence>20</sequence>
+        <source display_value="Enter unique name for the external source">00cb796bc397b61011925f73e40131aa</source>
+        <sys_class_name>kb_external_content_handler</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-04 12:26:10</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>321c35abc397b61011925f73e40131a7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Enter unique name for the external source - Process</sys_name>
+        <sys_package display_value="IPLookup" source="x_1889261_iplookup">84ec9de7c393b61011925f73e4013167</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IPLookup">84ec9de7c393b61011925f73e4013167</sys_scope>
+        <sys_update_name>kb_external_content_handler_321c35abc397b61011925f73e40131a7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-04 12:26:10</sys_updated_on>
+    </kb_external_content_handler>
+</record_update>

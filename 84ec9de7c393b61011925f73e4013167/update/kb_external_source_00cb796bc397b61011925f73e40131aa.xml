@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="kb_external_source">
+    <kb_external_source action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <connection_alias display_value="ServiceNowNLU">278d20e573003300646108b24ff6a7a1</connection_alias>
+        <knowledge_base display_value="IT">a7e8a78bff0221009b20ffffffffff17</knowledge_base>
+        <name>Enter unique name for the external source</name>
+        <scheduled_job display_value="Enter unique name for the external source Job">3a1c35abc397b61011925f73e40131aa</scheduled_job>
+        <sys_class_name>kb_external_source</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-04 12:26:10</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>00cb796bc397b61011925f73e40131aa</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Enter unique name for the external source</sys_name>
+        <sys_package display_value="IPLookup" source="x_1889261_iplookup">84ec9de7c393b61011925f73e4013167</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IPLookup">84ec9de7c393b61011925f73e4013167</sys_scope>
+        <sys_update_name>kb_external_source_00cb796bc397b61011925f73e40131aa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-04 12:26:10</sys_updated_on>
+        <type>WEBDAV</type>
+    </kb_external_source>
+</record_update>
